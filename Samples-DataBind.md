@@ -3,10 +3,7 @@ MyHbase主要是ORM数据结构的映射，service只有简单的scanner和inser
 [ViewRecordPO](https://github.com/zoeKai/MyHbase/wiki/Samples-DataBind#ViewRecordPO)
 
 @HBaseTable(name = "view_record", family = "f")
-
 @ToString
-
-
 public class ViewRecordPO {
 
 	/**
