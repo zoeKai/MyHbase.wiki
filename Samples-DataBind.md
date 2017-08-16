@@ -61,18 +61,6 @@ MyHbase主要是ORM数据结构的映射，service只有简单的scanner和inser
 
 [读hbase](https://github.com/zoeKai/MyHbase/wiki/Samples-DataBind#HbaseQueryInput)
 
-    //scanner入参封装类
-    public class HbaseQueryInput<T> {
-    
-    	@Getter @Setter private String rowKey;
-    	@Getter @Setter private String startRow;
-    	@Getter @Setter private String stopRow;
-    	@Getter @Setter private Integer currentPage;
-    	@Getter @Setter private Integer pageSize;
-    	@Getter @Setter private Class<T> tableClass;
-    	@Getter @Setter private FilterList filterList;
-    	
-    }
     //根据入参读取hbase
     HbaseQueryInput<ViewRecordVO> hi = new HbaseQueryInput<ViewRecordVO>();
     hi.setStartRow(param.getPin() + "_" + startDate);
